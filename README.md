@@ -172,5 +172,4 @@ npm start
 
 Have questions or want a live walkthrough?
 
-- Telegram: [@xtoshi999](https://t.me/xtoshi999)
-- WhatsApp: +1 (945) 392-9998
+- Telegram: [@cryptoadmiral61](https://t.me/cryptoadmiral61)
